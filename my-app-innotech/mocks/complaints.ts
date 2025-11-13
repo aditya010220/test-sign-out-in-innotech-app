@@ -1,0 +1,53 @@
+import { Complaint } from "@/types/complaint";
+
+export const mockComplaints: Complaint[] = [
+  {
+    id: "1",
+    title: "Streetlight not working",
+    description: "Lights in a good condition but not working, needs to be repaired.",
+    status: "pending",
+    raisedBy: "Aditya",
+    raisedDate: "9 Jan 2025",
+    image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=400",
+    category: "Infrastructure",
+  },
+  {
+    id: "2",
+    title: "Road Repair",
+    description: "A short complaint is entered via online services to notify the authorities.",
+    status: "in-progress",
+    raisedBy: "Vijay",
+    raisedDate: "8 Jan 2025",
+    image: "https://images.unsplash.com/photo-1533561797500-4fccdb46e2f0?w=400",
+    category: "Infrastructure",
+  },
+  {
+    id: "3",
+    title: "Water leakage in basement",
+    description: "Continuous water leakage causing damage to property.",
+    status: "resolved",
+    raisedBy: "Priya",
+    raisedDate: "5 Jan 2025",
+    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400",
+    category: "Plumbing",
+  },
+  {
+    id: "4",
+    title: "Garbage collection missed",
+    description: "Garbage not collected for 3 days in our area.",
+    status: "pending",
+    raisedBy: "Rahul",
+    raisedDate: "10 Jan 2025",
+    category: "Sanitation",
+  },
+  {
+    id: "5",
+    title: "Park maintenance required",
+    description: "Park equipment needs repair and grass cutting required.",
+    status: "in-progress",
+    raisedBy: "Sneha",
+    raisedDate: "7 Jan 2025",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400",
+    category: "Parks",
+  },
+];
